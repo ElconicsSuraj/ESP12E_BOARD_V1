@@ -2,8 +2,8 @@
 #include <PubSubClient.h>
 
 // ---- WiFi & MQTT Setup ----
-const char* ssid = "AMP_WiFi";
-const char* password = "amoghmp98";
+const char* ssid = "Elconics";
+const char* password = "Elconics@123";
 const char* mqtt_server = "test.mosquitto.org";
 const int   mqtt_port = 1883;
 
